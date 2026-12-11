@@ -28,10 +28,13 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
+      # Linux libraries some R packages need (tidyverse's ragg/systemfonts/textshaping need the font ones).
       - name: Install system dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y libcurl4-openssl-dev libssl-dev libharfbuzz-dev libfribidi-dev
+          sudo apt-get install -y libcurl4-openssl-dev libssl-dev libxml2-dev \
+            libharfbuzz-dev libfribidi-dev libfontconfig1-dev libfreetype6-dev \
+            libpng-dev libtiff5-dev libjpeg-dev
 
       # R version is read from renv.lock so the two can't drift apart.
       # use-public-rspm installs pre-built Linux binaries (much faster than compiling).
