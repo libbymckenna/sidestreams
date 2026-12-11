@@ -1,8 +1,5 @@
 # options specified here will apply to all posts in this folder
-# list all the posts in the posts folder and sort them by date in descending order
-listing:
-  contents: posts
-  sort: "date desc"
+# (the list of posts on the home page is set up in index.qmd, not here)
 
 # freeze computational output
 # (see https://quarto.org/docs/projects/code-execution.html#freeze)

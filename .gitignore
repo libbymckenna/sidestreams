@@ -2,5 +2,10 @@
 .Rhistory
 .RData
 .Ruserdata
+.DS_Store
 
+# Quarto build output (the live site is built by GitHub Actions onto gh-pages)
 /.quarto/
+/_site/
+/docs/
+/_freeze/

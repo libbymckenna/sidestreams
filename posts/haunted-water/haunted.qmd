@@ -34,7 +34,7 @@ hist_data <- data.frame(raw_toc = rep(c(3.5,3.3,3.8,3.2), 3),
 
 Total organic carbon (TOC) is a bulk measurement that indicates the amount of organic matter in a water. However, properties of organic matter can vary widely. You may have heard terms like "humic" or "fulvic" fractions to describe different types of TOC. There are several analytical methods that can help uncover different TOC properties, such as fluorescence or size fractionation. But for most water treatment plants, we're concerned about two main questions: TOC removal and disinfection byproduct (DBP) formation. Using historical data directly can be challenging because there are many water quality and operational parameters that impact how well TOC is removed and how much DBPs will form. Luckily, we have empirical models that can help understand plant performance and correct for these factors.
 
-This description assumes you already have a basic knowledge of `tidywater`. If you don't know how to create a `water` or how to connect functions togethers, start with the "getting started" [vignette](github.com/BrownandCaldwell/tidywater).
+This description assumes you already have a basic knowledge of `tidywater`. If you don't know how to create a `water` or how to connect functions together, start with the "getting started" [vignette](https://github.com/BrownandCaldwell-Public/tidywater).
 
 We'll start by looking at these functions for one condition. We'll begin by defining a `water` that has all the parameters we need for modeling.
 
