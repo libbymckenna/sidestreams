@@ -18,7 +18,10 @@ concurrency:
 
 jobs:
   build-deploy:
-    runs-on: ubuntu-latest
+    # Pinned (not ubuntu-latest): the package versions in renv.lock are from 2024 and
+    # some (e.g. systemfonts 1.1.0) won't compile on newer Ubuntu. 22.04 has prebuilt
+    # binaries for them. Revisit when renv.lock is updated.
+    runs-on: ubuntu-22.04
     permissions:
       contents: write
     steps:
